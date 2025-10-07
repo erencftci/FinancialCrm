@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|c:\\users\\sancak\\desktop\\financalcrm\\financialcrm\\financialcrm\\frmbanks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|solutionrelative:financialcrm\\frmbanks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmBanks.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\FrmBanks.cs",
+              "RelativeDocumentMoniker": "FinancialCrm\\FrmBanks.cs",
+              "ToolTip": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\FrmBanks.cs [Design]",
+              "RelativeToolTip": "FinancialCrm\\FrmBanks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:51:19.777Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
