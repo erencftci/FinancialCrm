@@ -79,9 +79,9 @@
 			this.label1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
 			this.label1.Location = new System.Drawing.Point(24, 14);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(138, 27);
+			this.label1.Size = new System.Drawing.Size(142, 27);
 			this.label1.TabIndex = 2;
-			this.label1.Text = "Banka Formu";
+			this.label1.Text = "Fatura Formu";
 			// 
 			// panel1
 			// 
@@ -111,6 +111,7 @@
 			this.button8.TabIndex = 7;
 			this.button8.Text = "Çıkış Yap";
 			this.button8.UseVisualStyleBackColor = false;
+			this.button8.Click += new System.EventHandler(this.button8_Click);
 			// 
 			// button7
 			// 
@@ -137,6 +138,7 @@
 			this.button6.TabIndex = 5;
 			this.button6.Text = "Dashboard";
 			this.button6.UseVisualStyleBackColor = false;
+			this.button6.Click += new System.EventHandler(this.button6_Click);
 			// 
 			// button5
 			// 
@@ -163,6 +165,7 @@
 			this.button4.TabIndex = 3;
 			this.button4.Text = "Giderler";
 			this.button4.UseVisualStyleBackColor = false;
+			this.button4.Click += new System.EventHandler(this.button4_Click);
 			// 
 			// button3
 			// 
@@ -176,6 +179,7 @@
 			this.button3.TabIndex = 2;
 			this.button3.Text = "Faturalar";
 			this.button3.UseVisualStyleBackColor = false;
+			this.button3.Click += new System.EventHandler(this.button3_Click);
 			// 
 			// btnBanksForm
 			// 
@@ -204,6 +208,7 @@
 			this.button1.TabIndex = 0;
 			this.button1.Text = "Kategoriler";
 			this.button1.UseVisualStyleBackColor = false;
+			this.button1.Click += new System.EventHandler(this.button1_Click);
 			// 
 			// panel3
 			// 
@@ -384,8 +389,7 @@
 			// 
 			// FrmBilling
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
 			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(223)))), ((int)(((byte)(230)))), ((int)(((byte)(233)))));
 			this.ClientSize = new System.Drawing.Size(1154, 583);
 			this.Controls.Add(this.panel4);
@@ -395,7 +399,7 @@
 			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
 			this.Name = "FrmBilling";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Ödeme Formu";
+			this.Text = "Fatura Formu";
 			this.Load += new System.EventHandler(this.FrmBilling_Load);
 			this.panel2.ResumeLayout(false);
 			this.panel2.PerformLayout();

@@ -29,12 +29,12 @@
 		private void InitializeComponent()
 		{
 			this.components = new System.ComponentModel.Container();
-			System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-			System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-			System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-			System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-			System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-			System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+			System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+			System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+			System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
+			System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea4 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+			System.Windows.Forms.DataVisualization.Charting.Legend legend4 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+			System.Windows.Forms.DataVisualization.Charting.Series series4 = new System.Windows.Forms.DataVisualization.Charting.Series();
 			this.lblLastBankProcessAmount = new System.Windows.Forms.Label();
 			this.label4 = new System.Windows.Forms.Label();
 			this.panel5 = new System.Windows.Forms.Panel();
@@ -59,8 +59,8 @@
 			this.chart1 = new System.Windows.Forms.DataVisualization.Charting.Chart();
 			this.chart2 = new System.Windows.Forms.DataVisualization.Charting.Chart();
 			this.panel6 = new System.Windows.Forms.Panel();
-			this.panel7 = new System.Windows.Forms.Panel();
 			this.label3 = new System.Windows.Forms.Label();
+			this.panel7 = new System.Windows.Forms.Panel();
 			this.label5 = new System.Windows.Forms.Label();
 			this.panel5.SuspendLayout();
 			this.panel3.SuspendLayout();
@@ -198,6 +198,7 @@
 			this.button8.TabIndex = 7;
 			this.button8.Text = "Çıkış Yap";
 			this.button8.UseVisualStyleBackColor = false;
+			this.button8.Click += new System.EventHandler(this.button8_Click);
 			// 
 			// button7
 			// 
@@ -250,6 +251,7 @@
 			this.btnBillForm2.TabIndex = 3;
 			this.btnBillForm2.Text = "Giderler";
 			this.btnBillForm2.UseVisualStyleBackColor = false;
+			this.btnBillForm2.Click += new System.EventHandler(this.btnBillForm2_Click);
 			// 
 			// button3
 			// 
@@ -263,6 +265,7 @@
 			this.button3.TabIndex = 2;
 			this.button3.Text = "Faturalar";
 			this.button3.UseVisualStyleBackColor = false;
+			this.button3.Click += new System.EventHandler(this.button3_Click);
 			// 
 			// button2
 			// 
@@ -277,6 +280,7 @@
 			this.button2.TabIndex = 1;
 			this.button2.Text = "Bankalar";
 			this.button2.UseVisualStyleBackColor = false;
+			this.button2.Click += new System.EventHandler(this.button2_Click);
 			// 
 			// button1
 			// 
@@ -290,6 +294,7 @@
 			this.button1.TabIndex = 0;
 			this.button1.Text = "Kategoriler";
 			this.button1.UseVisualStyleBackColor = false;
+			this.button1.Click += new System.EventHandler(this.button1_Click);
 			// 
 			// panel4
 			// 
@@ -328,33 +333,34 @@
 			// 
 			// chart1
 			// 
-			chartArea1.Name = "ChartArea1";
-			this.chart1.ChartAreas.Add(chartArea1);
-			legend1.Name = "Legend1";
-			this.chart1.Legends.Add(legend1);
+			chartArea3.Name = "ChartArea1";
+			this.chart1.ChartAreas.Add(chartArea3);
+			legend3.Name = "Legend1";
+			this.chart1.Legends.Add(legend3);
 			this.chart1.Location = new System.Drawing.Point(253, 283);
 			this.chart1.Name = "chart1";
-			series1.ChartArea = "ChartArea1";
-			series1.Legend = "Legend1";
-			series1.Name = "Series1";
-			this.chart1.Series.Add(series1);
+			series3.ChartArea = "ChartArea1";
+			series3.Legend = "Legend1";
+			series3.Name = "Series1";
+			this.chart1.Series.Add(series3);
 			this.chart1.Size = new System.Drawing.Size(411, 288);
 			this.chart1.TabIndex = 10;
 			this.chart1.Text = "chart1";
+			this.chart1.Click += new System.EventHandler(this.chart1_Click);
 			// 
 			// chart2
 			// 
-			chartArea2.Name = "ChartArea1";
-			this.chart2.ChartAreas.Add(chartArea2);
-			legend2.Name = "Legend1";
-			this.chart2.Legends.Add(legend2);
+			chartArea4.Name = "ChartArea1";
+			this.chart2.ChartAreas.Add(chartArea4);
+			legend4.Name = "Legend1";
+			this.chart2.Legends.Add(legend4);
 			this.chart2.Location = new System.Drawing.Point(721, 283);
 			this.chart2.Name = "chart2";
-			series2.ChartArea = "ChartArea1";
-			series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
-			series2.Legend = "Legend1";
-			series2.Name = "Faturalar";
-			this.chart2.Series.Add(series2);
+			series4.ChartArea = "ChartArea1";
+			series4.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
+			series4.Legend = "Legend1";
+			series4.Name = "Faturalar";
+			this.chart2.Series.Add(series4);
 			this.chart2.Size = new System.Drawing.Size(411, 288);
 			this.chart2.TabIndex = 11;
 			this.chart2.Text = "chart2";
@@ -368,15 +374,6 @@
 			this.panel6.Size = new System.Drawing.Size(411, 58);
 			this.panel6.TabIndex = 12;
 			// 
-			// panel7
-			// 
-			this.panel7.BackColor = System.Drawing.Color.PaleVioletRed;
-			this.panel7.Controls.Add(this.label5);
-			this.panel7.Location = new System.Drawing.Point(721, 219);
-			this.panel7.Name = "panel7";
-			this.panel7.Size = new System.Drawing.Size(411, 58);
-			this.panel7.TabIndex = 13;
-			// 
 			// label3
 			// 
 			this.label3.AutoSize = true;
@@ -388,6 +385,15 @@
 			this.label3.TabIndex = 2;
 			this.label3.Text = "Banka Hesaplarındaki Para Miktarına\r\n Aşağıdaki Grafikten Ulaşabilirsiniz";
 			this.label3.Click += new System.EventHandler(this.label3_Click);
+			// 
+			// panel7
+			// 
+			this.panel7.BackColor = System.Drawing.Color.PaleVioletRed;
+			this.panel7.Controls.Add(this.label5);
+			this.panel7.Location = new System.Drawing.Point(721, 219);
+			this.panel7.Name = "panel7";
+			this.panel7.Size = new System.Drawing.Size(411, 58);
+			this.panel7.TabIndex = 13;
 			// 
 			// label5
 			// 
@@ -403,8 +409,7 @@
 			// 
 			// FrmDashboard
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
 			this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(223)))), ((int)(((byte)(230)))), ((int)(((byte)(233)))));
 			this.ClientSize = new System.Drawing.Size(1154, 583);
 			this.Controls.Add(this.panel7);
@@ -417,7 +422,8 @@
 			this.Controls.Add(this.panel4);
 			this.Controls.Add(this.panel1);
 			this.Name = "FrmDashboard";
-			this.Text = " ";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.Text = "Dashboard Formu";
 			this.Load += new System.EventHandler(this.FrmDashboard_Load);
 			this.panel5.ResumeLayout(false);
 			this.panel5.PerformLayout();

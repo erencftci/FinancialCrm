@@ -100,5 +100,36 @@ namespace FinancialCrm
 			frm.Show();
 			this.Hide();
 		}
+
+		private void button6_Click(object sender, EventArgs e)
+		{
+			FrmDashboard frm = new FrmDashboard();
+			frm.Show();
+			this.Hide();
+		}
+
+		private void button8_Click(object sender, EventArgs e)
+		{
+			this.Close();
+		}
+
+		private void button1_Click(object sender, EventArgs e)
+		{
+			FrmCategory frm = new FrmCategory();
+			frm.Show();
+			this.Hide();
+		}
+
+		private void button3_Click(object sender, EventArgs e)
+		{
+
+		}
+
+		private void button4_Click(object sender, EventArgs e)
+		{
+			FrmSpending frm = new FrmSpending();
+			frm.Show();
+			this.Hide();
+		}
 	}
 }

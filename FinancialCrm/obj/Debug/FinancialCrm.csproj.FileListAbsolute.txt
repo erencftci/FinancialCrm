@@ -16,3 +16,5 @@ C:\Users\Sancak\Desktop\FinancalCrm\FinancialCrm\FinancialCrm\bin\Debug\EntityFr
 C:\Users\Sancak\Desktop\FinancalCrm\FinancialCrm\FinancialCrm\obj\Debug\Financia.1DE9CF8F.Up2Date
 C:\Users\Sancak\Desktop\FinancalCrm\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmBilling.resources
 C:\Users\Sancak\Desktop\FinancalCrm\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmDashboard.resources
+C:\Users\Sancak\Desktop\FinancalCrm\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmCategory.resources
+C:\Users\Sancak\Desktop\FinancalCrm\FinancialCrm\FinancialCrm\obj\Debug\FinancialCrm.FrmSpending.resources

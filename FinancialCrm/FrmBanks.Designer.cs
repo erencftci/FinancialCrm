@@ -96,6 +96,7 @@
 			this.button8.TabIndex = 7;
 			this.button8.Text = "Çıkış Yap";
 			this.button8.UseVisualStyleBackColor = false;
+			this.button8.Click += new System.EventHandler(this.button8_Click);
 			// 
 			// button7
 			// 
@@ -122,6 +123,7 @@
 			this.button6.TabIndex = 5;
 			this.button6.Text = "Dashboard";
 			this.button6.UseVisualStyleBackColor = false;
+			this.button6.Click += new System.EventHandler(this.button6_Click);
 			// 
 			// button5
 			// 
@@ -162,6 +164,7 @@
 			this.button3.TabIndex = 2;
 			this.button3.Text = "Faturalar";
 			this.button3.UseVisualStyleBackColor = false;
+			this.button3.Click += new System.EventHandler(this.button3_Click);
 			// 
 			// button2
 			// 
@@ -190,6 +193,7 @@
 			this.button1.TabIndex = 0;
 			this.button1.Text = "Kategoriler";
 			this.button1.UseVisualStyleBackColor = false;
+			this.button1.Click += new System.EventHandler(this.button1_Click);
 			// 
 			// panel2
 			// 
