@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|c:\\users\\sancak\\desktop\\financalcrm\\financialcrm\\financialcrm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|solutionrelative:financialcrm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|c:\\users\\sancak\\desktop\\financalcrm\\financialcrm\\financialcrm\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|solutionrelative:financialcrm\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|c:\\users\\sancak\\desktop\\financalcrm\\financialcrm\\financialcrm\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7CB52125-7978-4E11-89E4-2A10B478E9AD}|FinancialCrm\\FinancialCrm.csproj|solutionrelative:financialcrm\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,13 +27,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\Form1.cs",
-              "RelativeDocumentMoniker": "FinancialCrm\\Form1.cs",
-              "ToolTip": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\Form1.cs [Design]",
-              "RelativeToolTip": "FinancialCrm\\Form1.cs [Design]",
+              "Title": "FrmDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "FinancialCrm\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\FrmDashboard.cs",
+              "RelativeToolTip": "FinancialCrm\\FrmDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T12:27:29.605Z",
+              "WhenOpened": "2025-10-10T17:11:53.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "FinancialCrm\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\Sancak\\Desktop\\FinancalCrm\\FinancialCrm\\FinancialCrm\\FrmDashboard.cs [Design]",
+              "RelativeToolTip": "FinancialCrm\\FrmDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T16:09:39.524Z",
               "EditorCaption": " [Design]"
             }
           ]
